@@ -1,24 +1,36 @@
-# 🎈 Blank app template
+# 🏠 Nashville Housing Data Cleaning
 
-A simple Streamlit app template for you to modify!
+Application Streamlit pour nettoyer et préparer le dataset Nashville Housing.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Fonctionnalités
 
-### How to run it on your own machine
+- Chargement automatique du dataset depuis GitHub
+- Aperçu des données originales (lignes, colonnes, valeurs manquantes)
+- Nettoyage des données :
+  - conversion des dates (`SaleDateConverted`)
+  - gestion des adresses manquantes
+  - séparation des adresses (`PropertyAddress`, `OwnerAddress`)
+  - standardisation de `SoldAsVacant` (`Y`/`N` → `Yes`/`No`)
+  - suppression des doublons
+  - suppression des colonnes inutiles
+- Affichage des résultats (lignes originales, lignes nettoyées, doublons supprimés)
+- Téléchargement du dataset nettoyé au format CSV
 
-Prerequisite: install `uv` if you don't already have it.
+## Lancer l'application en local
+
+Prérequis : installer `uv` si ce n'est pas déjà fait.
 
 ```
 $ curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-1. Sync the dependencies
+1. Installer les dépendances
 
    ```
    $ uv sync
    ```
 
-2. Run the app
+2. Lancer l'application
 
    ```
    $ uv run streamlit run streamlit_app.py

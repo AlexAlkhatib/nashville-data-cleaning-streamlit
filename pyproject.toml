@@ -1,10 +1,12 @@
 [project]
-name = "blank-app-template"
+name = "nashville-data-cleaning"
 version = "0.1.0"
-description = "A simple Streamlit app template."
+description = "Application Streamlit pour nettoyer le dataset Nashville Housing."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
     "streamlit>=1.61.1",
 ]
 
