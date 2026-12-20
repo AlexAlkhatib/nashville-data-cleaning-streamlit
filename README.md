@@ -35,4 +35,3 @@ Application en ligne : <https://nashville-data-cleaning.streamlit.app>
 - `streamlit_app.py` : l'application complète.
 - `requirements.txt` : les dépendances pour Streamlit Community Cloud.
 - `pyproject.toml` : les mêmes dépendances pour `uv`.
-- `URL.txt` : l'adresse de l'application en ligne.
