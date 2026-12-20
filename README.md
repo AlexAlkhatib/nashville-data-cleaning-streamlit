@@ -4,23 +4,10 @@ Application Streamlit pour nettoyer et préparer le dataset Nashville Housing.
 
 ## Lancer l'application en local
 
-Prérequis : installer `uv` si ce n'est pas déjà fait.
-
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
-1. Installer les dépendances
-
-   ```
-   $ uv sync
-   ```
-
-2. Lancer l'application
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
 
 ## Déployer sur Streamlit Community Cloud
 
