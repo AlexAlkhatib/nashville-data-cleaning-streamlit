@@ -3,7 +3,7 @@ name = "nashville-data-cleaning"
 version = "0.1.0"
 description = "Application Streamlit pour nettoyer le dataset Nashville Housing."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = [
     "numpy>=2.0",
     "pandas>=2.2",
